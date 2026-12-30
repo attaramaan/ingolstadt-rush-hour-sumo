@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 50% cooperative self-driving cars (CACC). Rush hour: starts 15:45 (15 min warm-up), measured 16:00-17:00, ends 17:30. Same settings as the study runs, seed 1. -->
+<configuration>
+    <input>
+        <net-file value="a9.net.xml"/>
+        <route-files value="traffic_16h.rou.xml"/>
+        <additional-files value="drivers_cacc50.add.xml,lights.add.xml,route_line.add.xml"/>
+    </input>
+    <time>
+        <begin value="56700"/>
+        <end value="63000"/>
+        <step-length value="0.1"/>
+    </time>
+    <random_number>
+        <seed value="1"/>
+    </random_number>
+    <processing>
+        <ignore-junction-blocker value="15"/>
+        <time-to-teleport value="300"/>
+    </processing>
+    <gui_only>
+        <gui-settings-file value="view.xml"/>
+    </gui_only>
+</configuration>

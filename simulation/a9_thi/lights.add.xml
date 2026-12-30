@@ -1,0 +1,476 @@
+<additional>
+<WAUT startProg="real_tl_3021_1" refTime="0" id="waut_cluster_285141680_335575054_792810637_792810658">
+
+      <wautSwitch time="3600" to="real_tl_3021_1"/>
+
+      <wautSwitch time="7200" to="real_tl_3021_2"/>
+
+      <wautSwitch time="10800" to="real_tl_3021_3"/>
+
+      <wautSwitch time="14400" to="real_tl_3021_4"/>
+
+      <wautSwitch time="18000" to="real_tl_3021_5"/>
+
+      <wautSwitch time="21600" to="real_tl_3021_6"/>
+
+      <wautSwitch time="25200" to="real_tl_3021_7"/>
+
+      <wautSwitch time="28800" to="real_tl_3021_8"/>
+
+      <wautSwitch time="32400" to="real_tl_3021_9"/>
+
+      <wautSwitch time="36000" to="real_tl_3021_10"/>
+
+      <wautSwitch time="39600" to="real_tl_3021_11"/>
+
+      <wautSwitch time="43200" to="real_tl_3021_12"/>
+
+      <wautSwitch time="46800" to="real_tl_3021_13"/>
+
+      <wautSwitch time="50400" to="real_tl_3021_14"/>
+
+      <wautSwitch time="54000" to="real_tl_3021_15"/>
+
+      <wautSwitch time="57600" to="real_tl_3021_16"/>
+
+      <wautSwitch time="61200" to="real_tl_3021_17"/>
+
+      <wautSwitch time="64800" to="real_tl_3021_18"/>
+
+      <wautSwitch time="68400" to="real_tl_3021_19"/>
+
+      <wautSwitch time="72000" to="real_tl_3021_20"/>
+
+      <wautSwitch time="75600" to="real_tl_3021_21"/>
+
+      <wautSwitch time="79200" to="real_tl_3021_22"/>
+
+      <wautSwitch time="82800" to="real_tl_3021_23"/>
+
+   </WAUT>
+<wautJunction wautID="waut_cluster_285141680_335575054_792810637_792810658" junctionID="cluster_285141680_335575054_792810637_792810658"/>
+<WAUT startProg="real_tl_3050_1" refTime="0" id="waut_gneJ67">
+
+      <wautSwitch time="3600" to="real_tl_3050_1"/>
+
+      <wautSwitch time="7200" to="real_tl_3050_2"/>
+
+      <wautSwitch time="10800" to="real_tl_3050_3"/>
+
+      <wautSwitch time="14400" to="real_tl_3050_4"/>
+
+      <wautSwitch time="18000" to="real_tl_3050_5"/>
+
+      <wautSwitch time="21600" to="real_tl_3050_6"/>
+
+      <wautSwitch time="25200" to="real_tl_3050_7"/>
+
+      <wautSwitch time="28800" to="real_tl_3050_8"/>
+
+      <wautSwitch time="32400" to="real_tl_3050_9"/>
+
+      <wautSwitch time="36000" to="real_tl_3050_10"/>
+
+      <wautSwitch time="39600" to="real_tl_3050_11"/>
+
+      <wautSwitch time="43200" to="real_tl_3050_12"/>
+
+      <wautSwitch time="46800" to="real_tl_3050_13"/>
+
+      <wautSwitch time="50400" to="real_tl_3050_14"/>
+
+      <wautSwitch time="54000" to="real_tl_3050_15"/>
+
+      <wautSwitch time="57600" to="real_tl_3050_16"/>
+
+      <wautSwitch time="61200" to="real_tl_3050_17"/>
+
+      <wautSwitch time="64800" to="real_tl_3050_18"/>
+
+      <wautSwitch time="68400" to="real_tl_3050_19"/>
+
+      <wautSwitch time="72000" to="real_tl_3050_20"/>
+
+      <wautSwitch time="75600" to="real_tl_3050_21"/>
+
+      <wautSwitch time="79200" to="real_tl_3050_22"/>
+
+      <wautSwitch time="82800" to="real_tl_3050_23"/>
+
+   </WAUT>
+<wautJunction wautID="waut_gneJ67" junctionID="gneJ67"/>
+<WAUT startProg="real_tl_3040_1" refTime="0" id="waut_cluster_25579770_2633530003_2633530004_2633530005">
+
+      <wautSwitch time="3600" to="real_tl_3040_1"/>
+
+      <wautSwitch time="7200" to="real_tl_3040_2"/>
+
+      <wautSwitch time="10800" to="real_tl_3040_3"/>
+
+      <wautSwitch time="14400" to="real_tl_3040_4"/>
+
+      <wautSwitch time="18000" to="real_tl_3040_5"/>
+
+      <wautSwitch time="21600" to="real_tl_3040_6"/>
+
+      <wautSwitch time="25200" to="real_tl_3040_7"/>
+
+      <wautSwitch time="28800" to="real_tl_3040_8"/>
+
+      <wautSwitch time="32400" to="real_tl_3040_9"/>
+
+      <wautSwitch time="36000" to="real_tl_3040_10"/>
+
+      <wautSwitch time="39600" to="real_tl_3040_11"/>
+
+      <wautSwitch time="43200" to="real_tl_3040_12"/>
+
+      <wautSwitch time="46800" to="real_tl_3040_13"/>
+
+      <wautSwitch time="50400" to="real_tl_3040_14"/>
+
+      <wautSwitch time="54000" to="real_tl_3040_15"/>
+
+      <wautSwitch time="57600" to="real_tl_3040_16"/>
+
+      <wautSwitch time="61200" to="real_tl_3040_17"/>
+
+      <wautSwitch time="64800" to="real_tl_3040_18"/>
+
+      <wautSwitch time="68400" to="real_tl_3040_19"/>
+
+      <wautSwitch time="72000" to="real_tl_3040_20"/>
+
+      <wautSwitch time="75600" to="real_tl_3040_21"/>
+
+      <wautSwitch time="79200" to="real_tl_3040_22"/>
+
+      <wautSwitch time="82800" to="real_tl_3040_23"/>
+
+   </WAUT>
+<wautJunction wautID="waut_cluster_25579770_2633530003_2633530004_2633530005" junctionID="cluster_25579770_2633530003_2633530004_2633530005"/>
+<WAUT startProg="real_tl_3130_5" refTime="0" id="waut_cluster_13876315_20921026_2363220623_476074973_476074977_476074983">
+
+      <wautSwitch time="3600" to="real_tl_3130_5"/>
+
+      <wautSwitch time="7200" to="real_tl_3130_5"/>
+
+      <wautSwitch time="10800" to="real_tl_3130_5"/>
+
+      <wautSwitch time="14400" to="real_tl_3130_5"/>
+
+      <wautSwitch time="18000" to="real_tl_3130_5"/>
+
+      <wautSwitch time="21600" to="real_tl_3130_6"/>
+
+      <wautSwitch time="25200" to="real_tl_3130_7"/>
+
+      <wautSwitch time="28800" to="real_tl_3130_8"/>
+
+      <wautSwitch time="32400" to="real_tl_3130_9"/>
+
+      <wautSwitch time="36000" to="real_tl_3130_10"/>
+
+      <wautSwitch time="39600" to="real_tl_3130_11"/>
+
+      <wautSwitch time="43200" to="real_tl_3130_12"/>
+
+      <wautSwitch time="46800" to="real_tl_3130_13"/>
+
+      <wautSwitch time="50400" to="real_tl_3130_14"/>
+
+      <wautSwitch time="54000" to="real_tl_3130_15"/>
+
+      <wautSwitch time="57600" to="real_tl_3130_16"/>
+
+      <wautSwitch time="61200" to="real_tl_3130_17"/>
+
+      <wautSwitch time="64800" to="real_tl_3130_18"/>
+
+      <wautSwitch time="68400" to="real_tl_3130_19"/>
+
+      <wautSwitch time="72000" to="real_tl_3130_20"/>
+
+      <wautSwitch time="75600" to="real_tl_3130_21"/>
+
+      <wautSwitch time="79200" to="real_tl_3130_22"/>
+
+      <wautSwitch time="82800" to="real_tl_3130_23"/>
+
+   </WAUT>
+<wautJunction wautID="waut_cluster_13876315_20921026_2363220623_476074973_476074977_476074983" junctionID="cluster_13876315_20921026_2363220623_476074973_476074977_476074983"/>
+<WAUT startProg="real_tl_3120_5" refTime="0" id="waut_279299817">
+
+      <wautSwitch time="3600" to="real_tl_3120_5"/>
+
+      <wautSwitch time="7200" to="real_tl_3120_5"/>
+
+      <wautSwitch time="10800" to="real_tl_3120_5"/>
+
+      <wautSwitch time="14400" to="real_tl_3120_5"/>
+
+      <wautSwitch time="18000" to="real_tl_3120_5"/>
+
+      <wautSwitch time="21600" to="real_tl_3120_6"/>
+
+      <wautSwitch time="25200" to="real_tl_3120_7"/>
+
+      <wautSwitch time="28800" to="real_tl_3120_8"/>
+
+      <wautSwitch time="32400" to="real_tl_3120_9"/>
+
+      <wautSwitch time="36000" to="real_tl_3120_10"/>
+
+      <wautSwitch time="39600" to="real_tl_3120_11"/>
+
+      <wautSwitch time="43200" to="real_tl_3120_12"/>
+
+      <wautSwitch time="46800" to="real_tl_3120_13"/>
+
+      <wautSwitch time="50400" to="real_tl_3120_14"/>
+
+      <wautSwitch time="54000" to="real_tl_3120_15"/>
+
+      <wautSwitch time="57600" to="real_tl_3120_16"/>
+
+      <wautSwitch time="61200" to="real_tl_3120_17"/>
+
+      <wautSwitch time="64800" to="real_tl_3120_18"/>
+
+      <wautSwitch time="68400" to="real_tl_3120_19"/>
+
+      <wautSwitch time="72000" to="real_tl_3120_20"/>
+
+   </WAUT>
+<wautJunction wautID="waut_279299817" junctionID="279299817"/>
+<WAUT startProg="real_tl_3080_6" refTime="0" id="waut_cluster_260470961_427693937">
+
+      <wautSwitch time="3600" to="real_tl_3080_6"/>
+
+      <wautSwitch time="7200" to="real_tl_3080_6"/>
+
+      <wautSwitch time="10800" to="real_tl_3080_6"/>
+
+      <wautSwitch time="14400" to="real_tl_3080_6"/>
+
+      <wautSwitch time="18000" to="real_tl_3080_6"/>
+
+      <wautSwitch time="21600" to="real_tl_3080_6"/>
+
+      <wautSwitch time="25200" to="real_tl_3080_7"/>
+
+      <wautSwitch time="28800" to="real_tl_3080_8"/>
+
+      <wautSwitch time="32400" to="real_tl_3080_9"/>
+
+      <wautSwitch time="36000" to="real_tl_3080_10"/>
+
+      <wautSwitch time="39600" to="real_tl_3080_11"/>
+
+      <wautSwitch time="43200" to="real_tl_3080_12"/>
+
+      <wautSwitch time="46800" to="real_tl_3080_13"/>
+
+      <wautSwitch time="50400" to="real_tl_3080_14"/>
+
+      <wautSwitch time="54000" to="real_tl_3080_15"/>
+
+      <wautSwitch time="57600" to="real_tl_3080_16"/>
+
+      <wautSwitch time="61200" to="real_tl_3080_17"/>
+
+      <wautSwitch time="64800" to="real_tl_3080_18"/>
+
+      <wautSwitch time="68400" to="real_tl_3080_19"/>
+
+      <wautSwitch time="72000" to="real_tl_3080_20"/>
+
+      <wautSwitch time="75600" to="real_tl_3080_21"/>
+
+      <wautSwitch time="79200" to="real_tl_3080_22"/>
+
+   </WAUT>
+<wautJunction wautID="waut_cluster_260470961_427693937" junctionID="cluster_260470961_427693937"/>
+<WAUT startProg="real_tl_3022_6" refTime="0" id="waut_cluster_307632375_3300416891_3300416896_335543933">
+
+      <wautSwitch time="3600" to="real_tl_3022_6"/>
+
+      <wautSwitch time="7200" to="real_tl_3022_6"/>
+
+      <wautSwitch time="10800" to="real_tl_3022_6"/>
+
+      <wautSwitch time="14400" to="real_tl_3022_6"/>
+
+      <wautSwitch time="18000" to="real_tl_3022_6"/>
+
+      <wautSwitch time="21600" to="real_tl_3022_6"/>
+
+      <wautSwitch time="25200" to="real_tl_3022_7"/>
+
+      <wautSwitch time="28800" to="real_tl_3022_8"/>
+
+      <wautSwitch time="32400" to="real_tl_3022_9"/>
+
+      <wautSwitch time="36000" to="real_tl_3022_10"/>
+
+      <wautSwitch time="39600" to="real_tl_3022_11"/>
+
+      <wautSwitch time="43200" to="real_tl_3022_12"/>
+
+      <wautSwitch time="46800" to="real_tl_3022_13"/>
+
+      <wautSwitch time="50400" to="real_tl_3022_14"/>
+
+      <wautSwitch time="54000" to="real_tl_3022_15"/>
+
+      <wautSwitch time="57600" to="real_tl_3022_16"/>
+
+      <wautSwitch time="61200" to="real_tl_3022_17"/>
+
+      <wautSwitch time="64800" to="real_tl_3022_18"/>
+
+      <wautSwitch time="68400" to="real_tl_3022_19"/>
+
+      <wautSwitch time="72000" to="real_tl_3022_20"/>
+
+      <wautSwitch time="75600" to="real_tl_3022_21"/>
+
+      <wautSwitch time="79200" to="real_tl_3022_22"/>
+
+   </WAUT>
+<wautJunction wautID="waut_cluster_307632375_3300416891_3300416896_335543933" junctionID="cluster_307632375_3300416891_3300416896_335543933"/>
+<WAUT startProg="real_tl_3060_6" refTime="0" id="waut_25579778">
+
+      <wautSwitch time="3600" to="real_tl_3060_6"/>
+
+      <wautSwitch time="7200" to="real_tl_3060_6"/>
+
+      <wautSwitch time="10800" to="real_tl_3060_6"/>
+
+      <wautSwitch time="14400" to="real_tl_3060_6"/>
+
+      <wautSwitch time="18000" to="real_tl_3060_6"/>
+
+      <wautSwitch time="21600" to="real_tl_3060_6"/>
+
+      <wautSwitch time="25200" to="real_tl_3060_7"/>
+
+      <wautSwitch time="28800" to="real_tl_3060_8"/>
+
+      <wautSwitch time="32400" to="real_tl_3060_9"/>
+
+      <wautSwitch time="36000" to="real_tl_3060_10"/>
+
+      <wautSwitch time="39600" to="real_tl_3060_11"/>
+
+      <wautSwitch time="43200" to="real_tl_3060_12"/>
+
+      <wautSwitch time="46800" to="real_tl_3060_13"/>
+
+      <wautSwitch time="50400" to="real_tl_3060_14"/>
+
+      <wautSwitch time="54000" to="real_tl_3060_15"/>
+
+      <wautSwitch time="57600" to="real_tl_3060_16"/>
+
+      <wautSwitch time="61200" to="real_tl_3060_17"/>
+
+      <wautSwitch time="64800" to="real_tl_3060_18"/>
+
+      <wautSwitch time="68400" to="real_tl_3060_19"/>
+
+      <wautSwitch time="72000" to="real_tl_3060_20"/>
+
+   </WAUT>
+<wautJunction wautID="waut_25579778" junctionID="25579778"/>
+<WAUT startProg="real_tl_3060_6" refTime="0" id="waut_279014956">
+
+      <wautSwitch time="3600" to="real_tl_3060_6"/>
+
+      <wautSwitch time="7200" to="real_tl_3060_6"/>
+
+      <wautSwitch time="10800" to="real_tl_3060_6"/>
+
+      <wautSwitch time="14400" to="real_tl_3060_6"/>
+
+      <wautSwitch time="18000" to="real_tl_3060_6"/>
+
+      <wautSwitch time="21600" to="real_tl_3060_6"/>
+
+      <wautSwitch time="25200" to="real_tl_3060_7"/>
+
+      <wautSwitch time="28800" to="real_tl_3060_8"/>
+
+      <wautSwitch time="32400" to="real_tl_3060_9"/>
+
+      <wautSwitch time="36000" to="real_tl_3060_10"/>
+
+      <wautSwitch time="39600" to="real_tl_3060_11"/>
+
+      <wautSwitch time="43200" to="real_tl_3060_12"/>
+
+      <wautSwitch time="46800" to="real_tl_3060_13"/>
+
+      <wautSwitch time="50400" to="real_tl_3060_14"/>
+
+      <wautSwitch time="54000" to="real_tl_3060_15"/>
+
+      <wautSwitch time="57600" to="real_tl_3060_16"/>
+
+      <wautSwitch time="61200" to="real_tl_3060_17"/>
+
+      <wautSwitch time="64800" to="real_tl_3060_18"/>
+
+      <wautSwitch time="68400" to="real_tl_3060_19"/>
+
+      <wautSwitch time="72000" to="real_tl_3060_20"/>
+
+   </WAUT>
+<wautJunction wautID="waut_279014956" junctionID="279014956"/>
+<WAUT startProg="real_tl_3080_7" refTime="0" id="waut_gneJ233">
+
+      <wautSwitch time="3600" to="real_tl_3080_7"/>
+
+      <wautSwitch time="7200" to="real_tl_3080_7"/>
+
+      <wautSwitch time="10800" to="real_tl_3080_7"/>
+
+      <wautSwitch time="14400" to="real_tl_3080_7"/>
+
+      <wautSwitch time="18000" to="real_tl_3080_7"/>
+
+      <wautSwitch time="21600" to="real_tl_3080_7"/>
+
+      <wautSwitch time="25200" to="real_tl_3080_7"/>
+
+      <wautSwitch time="28800" to="real_tl_3080_8"/>
+
+      <wautSwitch time="32400" to="real_tl_3080_9"/>
+
+      <wautSwitch time="36000" to="real_tl_3080_10"/>
+
+      <wautSwitch time="39600" to="real_tl_3080_11"/>
+
+      <wautSwitch time="43200" to="real_tl_3080_12"/>
+
+      <wautSwitch time="46800" to="real_tl_3080_13"/>
+
+      <wautSwitch time="50400" to="real_tl_3080_14"/>
+
+      <wautSwitch time="54000" to="real_tl_3080_15"/>
+
+      <wautSwitch time="57600" to="real_tl_3080_16"/>
+
+      <wautSwitch time="61200" to="real_tl_3080_17"/>
+
+      <wautSwitch time="64800" to="real_tl_3080_18"/>
+
+      <wautSwitch time="68400" to="real_tl_3080_19"/>
+
+      <wautSwitch time="72000" to="real_tl_3080_20"/>
+
+      <wautSwitch time="75600" to="real_tl_3080_21"/>
+
+   </WAUT>
+<wautJunction wautID="waut_gneJ233" junctionID="gneJ233"/>
+</additional>
