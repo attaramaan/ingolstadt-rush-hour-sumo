@@ -17,7 +17,19 @@ SUMO simulations of adaptive cruise control (ACC) and cooperative adaptive cruis
 | 75 % | 311 s (+233 %) | 99 s (+6 %) | 12.7 min | 6.9 min |
 | 100 % | 577 s (+517 %) | 92 s (-1 %) | 18.1 min | 6.9 min |
 
-Mean of five runs. Delay changes are relative to 0 %.
+Mean of five runs. Delay changes are relative to the baseline (0 %), in which all vehicles are human-driven.
+
+## Charts of the paper
+
+| Figure | File in `figures/charts/` | Shows |
+|---|---|---|
+| Fig. 2 | `gs_delay` | Delay at Goethe-Schiller |
+| Fig. 3 | `a9_travel_time` | Travel time between the A9 and THI |
+| Fig. 4 | `gs_stops` | Stops at Goethe-Schiller |
+| Fig. 6 | `compare_areas` | Change in delay, both areas compared |
+| Fig. 7 | `a9_energy` | Electricity use and CO₂ emissions on the commute |
+
+![Change in delay in both study areas](figures/charts/compare_areas.png)
 
 ## Study design
 
@@ -85,4 +97,4 @@ python plot_paper_figures.py
 
 The road networks, traffic and signal plans in `simulation/` were cut from the [SUMO model of Ingolstadt](https://github.com/TUM-VT/sumo_ingolstadt) by AUDI AG and the Chair of Traffic Engineering and Control, Technical University of Munich. They are distributed under the Apache License 2.0 (`simulation/LICENSE-sumo_ingolstadt.md`). Changes: reduced to the two study areas, passenger-car types replaced by the types above, signal plans limited to the remaining traffic lights.
 
-M. Harth, M. Langer and K. Bogenberger, "Automated calibration of traffic demand and traffic lights in SUMO using real-world observations," *SUMO Conference Proceedings*, vol. 2, 2021, doi: [10.52825/scp.v2i.120](https://doi.org/10.52825/scp.v2i.120).
+M. Harth, M. Langer and K. Bogenberger, "Automated calibration of traffic demand and traffic lights in SUMO using real-world observations," *SUMO Conference Proceedings*, vol. 2, pp. 133–148, 2022, doi: [10.52825/scp.v2i.120](https://doi.org/10.52825/scp.v2i.120).
